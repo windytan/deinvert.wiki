@@ -4,6 +4,8 @@ Deinvert is a program for descrambling frequency inversion. This is a crude meth
 
 Deinvert supports simple inversion and split-band inversion. It doesn't support variable split-band.
 
+You can also scramble audio with deinvert. Just use the same settings as you would use for descrambling, but instead, use normal speech as the input. The output will be scrambled.
+
 * [How to get deinvert](How-to-get-deinvert)
 * [How to run deinvert](How-to-run-deinvert)
 * [How to find the right frequencies](How-to-find-the-right-frequencies)
