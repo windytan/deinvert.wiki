@@ -14,10 +14,10 @@ Open the WAV file in Audacity. Click on the little triangle in the top-left corn
 
 You will now see a frequency representation of the sound. Look for a frequency that is overall darker than all the other frequencies. This 'dip' will quite likely correspond to the split-point frequency.
 
-For example, in this file, the split-point frequency seems to be around 1.3 kHz, which corresponds to the option `-s 1200`.
+For example, in this file, the split-point frequency seems to be around 1.3 kHz, which corresponds to the option `-s 1300`.
 
 ![Split point](https://i.imgur.com/W7NgD2b.png)
 
 The inversion carrier frequency (`-f`) can be guessed; try one of the preset frequencies listed in the readme. Or you could try using Audacity for that, too. Open the same menu that you saw previously. Select *Spectrogram Settings...* and set the maximum frequency to 6000. Now you will see a wider range of frequencies. A good guess for the inversion carrier is where the "noise" seems to end; in this case, close to 3200 Hz.
 
-![6000 Hz](https://i.imgur.com/emCacYq.png)
+![6000 Hz](https://i.imgur.com/zSPeM0Z.png)
