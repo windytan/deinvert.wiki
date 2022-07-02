@@ -1,6 +1,6 @@
 ### Simple inversion
 
-For *simple inversion*, it doesn't matter so much which exact frequency you use. It is best found by trial-and-error: Try various presets and listen which sounds best.
+For *simple inversion*, it doesn't matter so much which exact frequency you use. It is best found by trial-and-error: Try various presets and listen which sounds best. There's a fair chance the audio will be somewhat intelligible with any setting.
 
 ### Split-band inversion
 
