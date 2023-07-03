@@ -8,7 +8,7 @@ You can also use the above method for *split-band scrambling*. If you don't spec
 
 If you wan't better audio quality, then there's a trick for finding out the split point frequency. For this, you will need some software with a spectrogram display. For example, Audacity can show spectrograms.
 
-Open the WAV file in Audacity. By default, you will see the waveform (oscillogram), like below. Click on the little triangle in the top-left corner of the track and select "Spectrogram".
+Open the sound file in Audacity. By default, you will see the waveform (oscillogram), like below. Click on the little triangle in the top-left corner of the track and select "Spectrogram".
 
 ![Select 'Spectrogram'](https://i.imgur.com/f21y2Qr.png)
 
