@@ -32,4 +32,4 @@ sudo apt update
 ```
 6. Follow the above build instructions for for Linux
 
-The resulting binary can be run inside WSL (se e [How to run deinvert](https://github.com/windytan/deinvert/wiki/How-to-run-deinvert). However you won't get a Windows native .exe with this method.
+The resulting binary can be run inside WSL (se e [How to run deinvert](https://github.com/windytan/deinvert/wiki/How-to-run-deinvert)). However you won't get a Windows native .exe with this method.
