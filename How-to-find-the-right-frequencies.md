@@ -2,9 +2,11 @@
 
 For *simple inversion*, it doesn't matter so much which exact frequency you use. It is best found by trial-and-error: Try various presets and listen which sounds best. There's a fair chance the audio will be somewhat intelligible with any setting.
 
+If the audio is not intelligible after running it through `deinvert` with default settings it's likely scrambled with another method.
+
 ### Split-band inversion
 
-You can also use the above method for *split-band scrambling*. If you don't specify the split point, deinvert will simply treat it as simple inversion. It won't sound perfect, but often it's intelligible.
+You can also use the above method for *split-band scrambling*. If you don't specify the split point, `deinvert` will simply treat it as simple inversion. It won't sound perfect, but often it's intelligible.
 
 If you wan't better audio quality, then there's a trick for finding out the split point frequency. For this, you will need some software with a spectrogram display. For example, Audacity can show spectrograms.
 
