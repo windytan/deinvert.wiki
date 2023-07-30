@@ -2,7 +2,7 @@
 
 For *simple inversion*, it doesn't matter so much which exact frequency you use. It is best found by trial-and-error: Try various presets and listen which sounds best. There's a fair chance the audio will be somewhat intelligible with any setting.
 
-If the audio is not intelligible after running it through `deinvert` with default settings it's likely scrambled with another method.
+If the audio is not intelligible after running it through `deinvert` with default settings it's likely not frequency inversion at all.
 
 ### Split-band inversion
 
