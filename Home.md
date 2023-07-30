@@ -16,6 +16,8 @@ Deinvert does not support variable split-band, time-slicing, digital scrambling,
 
 Frequency inversion is not a common form of scrambling audio these days. It's unlikely that a given sample of scrambled audio could be descrambled with deinvert.
 
+If you run a piece of scrambled audio through deinvert and it does not become even remotely intelligible it's probably not frequency inversion.
+
 ## What about the other way round?
 
 Yes, you can also scramble audio with deinvert. Just use the same settings as you would use for descrambling, but instead, use normal speech as the input. The output will be scrambled. Run it again and it becomes speech!
