@@ -34,6 +34,8 @@ If no input and output file is given, deinvert reads raw 16-bit PCM at 44100 Hz 
 
 It's probably not frequency inversion scrambling, and unfortunately cannot be descrambled with `deinvert`.
 
+I don't know if there is software to descramble more advanced scramblers. But if you know, please add it to this wiki.
+
 ## More info
 
 * [How to get and build deinvert](How-to-get-and-build-deinvert)
