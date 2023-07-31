@@ -1,26 +1,38 @@
-Welcome to the deinvert wiki!
+Welcome to the deinvert wiki! This FAQ may be helpful.
 
 ## What is deinvert?
 
-Deinvert is a program for descrambling _frequency inversion_. This is a crude method of obfuscating sound (making it hard to understand) used in some very old telephone and walkie-talkie systems. It's _not_ encryption; it's highly insecure and can be very easily reversed with simple math, or just by running this program again! It's like the ROT13 of audio.
+Deinvert is a command-line program for descrambling sound that has been obfuscated with _frequency inversion_.
 
 ## What is frequency inversion?
 
-Deinvert supports simple inversion and split-band inversion.
-
-Simple inversion uses an "inversion frequency", aka. an inversion carrier. All frequencies will be mirrored so that 0 Hz becomes the inversion carrier. For instance, if the inversion frequency is 2800 Hz, then a 100 Hz sound becomes a 2700 Hz sound. This is the same operation as [LSB modulation](https://en.wikipedia.org/wiki/Single-sideband_modulation).
-
-In split-band inversion, the band is first split in half, and each part is inverted separately. The exact split-point frequency is configurable.
+* Basically, the frequency spectrum of the sound gets flipped upside down. It makes it harder for a human listener to understand.
+* It is crude method of obfuscating sound used in some very old telephone and walkie-talkie systems. It's _not_ encryption; it's highly insecure and can be very easily reversed with simple math, a suitable radio, or just by running this program again!
+* Deinvert supports simple inversion and split-band inversion (but _not_ variable split-band).
+* Simple inversion uses an "inversion frequency", aka. an inversion carrier. All frequencies of the sound will be mirrored so that 0 Hz becomes the inversion carrier. For instance, if the inversion frequency is 2800 Hz, then a 100 Hz sound becomes a 2700 Hz sound. This is the same operation as [LSB modulation](https://en.wikipedia.org/wiki/Single-sideband_modulation).
+* In split-band inversion, the band is first split in half, and each part is inverted separately. The exact split-point frequency is configurable. If you don't know the split-point, it's probably OK. Much of the sound can be recovered as simple inversion.
 
 ## What deinvert is not?
 
-Deinvert does not support variable split-band, time-slicing, digital scrambling, or any other method of audio encryption/obfuscation; only frequency inversion.
+Deinvert does _not_ support variable split-band (VSB), time-slicing, digital scrambling, or any other method of audio encryption/obfuscation with a time-domain element. It only does frequency inversion.
 
-Frequency inversion is not a common form of scrambling audio these days. It's unlikely that a given sample of scrambled audio could be descrambled with deinvert. If you run a piece of scrambled audio through deinvert (with default settings) and it does not become even remotely intelligible it's unfortunately probably not frequency inversion.
+It's very unlikely that a random sample of scrambled audio could be descrambled with deinvert. Frequency inversion is not a common form of scrambling audio these days.  If you run a piece of scrambled audio through deinvert (with default settings) and it does not become even remotely intelligible it's unfortunately probably not frequency inversion.
 
-## What about the other way round?
+## How can I scramble some audio?
 
-Yes, you can also scramble audio with deinvert. Just use the same settings as you would use for descrambling, but instead, use normal speech as the input. The output will be scrambled. Run it again and it becomes speech! That's the magic of inversion.
+Yes, you can also scramble audio with `deinvert`. Just use the same settings as you would use for descrambling, but instead, use normal speech as the input. The output will be scrambled. Run it again and it becomes speech! That's the magic of inversion.
+
+Do note that frequency inversion is not encryption. It's only good for toy purposes. Don't use it for anything security critical.
+
+## What's the sound file format?
+
+Deinvert supports [libsndfile formats](https://libsndfile.github.io/libsndfile/formats.html). Do note that the list of formats continues after the table. For instance, OGG and MP3 support has been added.
+
+If no input and output file is given, deinvert reads raw 16-bit PCM at 44100 Hz via stdin (pipe) and outputs in the same format via stdout.
+
+## I tried deinvert but still can't understand the sound?
+
+It's probably not frequency inversion scrambling, and unfortunately cannot be descrambled with `deinvert`.
 
 ## More info
 
