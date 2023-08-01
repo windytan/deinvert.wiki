@@ -52,6 +52,10 @@ It's probably not frequency inversion scrambling, and unfortunately cannot be de
 
 I don't know if there is software to descramble modern scramblers. But if you know, please add it to this wiki.
 
+## Will deinvert support more scrambling methods in the future?
+
+No, it's only for frequency inversion.
+
 ## More info
 
 * [How to get and build deinvert](How-to-get-and-build-deinvert)
