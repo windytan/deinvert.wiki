@@ -1,26 +1,30 @@
-Welcome to the deinvert wiki! This FAQ may be helpful.
+Welcome to the deinvert wiki! This FAQ may be helpful. Please read through it - I try to answer the most frequent questions here.
 
 ## What is deinvert?
 
-Deinvert is a command-line program for descrambling sound that has been obfuscated with _frequency inversion_.
+Deinvert is a command-line program for descrambling sound that has been obfuscated with and old method called _frequency inversion_.
+
+## What deinvert is not?
+
+Deinvert does _not_ support any modern scrambler like variable split-band (VSB), time-slicing, digital scrambling, any kind of encryption, or anything else that has a time-domain element. It only does frequency inversion.
+
+It's very unlikely that a random modern sample of scrambled audio could be descrambled with deinvert. Frequency inversion is not a common form of scrambling audio these days.  If you run a piece of scrambled audio through deinvert (with default settings) and it does not become even remotely intelligible it's unfortunately probably not frequency inversion.
 
 ## What is frequency inversion?
 
-* Basically, the frequency spectrum of the sound gets flipped upside down. It makes it harder for a human listener to understand.
 * It is a historic and crude method of obfuscating sound used in some very old telephone and walkie-talkie systems. It's _not_ encryption; it's highly insecure and can be very easily reversed with simple math, a suitable radio, or just by running this program again!
-* Inversion scrambling is not used any more.
+* Basically, the frequency spectrum of the sound gets flipped upside down. It makes it harder for a human listener to understand.
+* Inversion scrambling is not used any more. Better methods have been developed.
 * Deinvert supports simple inversion and split-band inversion (but _not_ variable split-band).
 
-## What are the different types of inversion?
+## What are the different types of inversion supported?
 
 * *Simple inversion* uses an "inversion frequency", aka. an inversion carrier. All frequencies of the sound will be mirrored so that 0 Hz becomes the inversion carrier. For instance, if the inversion frequency is 2800 Hz, then a 100 Hz sound becomes a 2700 Hz sound. This is the same operation as [LSB modulation](https://en.wikipedia.org/wiki/Single-sideband_modulation).
 * In *split-band inversion*, the band is first split in half, and each part is inverted separately. The exact split-point frequency is configurable. If you don't know the split-point, it's probably OK. Much of the sound can be recovered as simple inversion.
 
-## What deinvert is not?
+## How can I tell if it's frequency inversion or not?
 
-Deinvert does _not_ support any modern scrambler like variable split-band (VSB), time-slicing, digital scrambling, encryption, or anything else that has a time-domain element. It only does frequency inversion.
-
-It's very unlikely that a random sample of scrambled audio could be descrambled with deinvert. Frequency inversion is not a common form of scrambling audio these days.  If you run a piece of scrambled audio through deinvert (with default settings) and it does not become even remotely intelligible it's unfortunately probably not frequency inversion.
+(To be added later)
 
 ## How can I scramble some audio?
 
