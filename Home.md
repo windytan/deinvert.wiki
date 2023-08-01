@@ -20,11 +20,17 @@ It's very unlikely that a random modern sample of scrambled audio could be descr
 ## What are the different types of inversion supported?
 
 * *Simple inversion* uses an "inversion frequency", aka. an inversion carrier. All frequencies of the sound will be mirrored so that 0 Hz becomes the inversion carrier. For instance, if the inversion frequency is 2800 Hz, then a 100 Hz sound becomes a 2700 Hz sound. This is the same operation as [LSB modulation](https://en.wikipedia.org/wiki/Single-sideband_modulation).
-* In *split-band inversion*, the band is first split in half, and each part is inverted separately. The exact split-point frequency is configurable. If you don't know the split-point, it's probably OK. Much of the sound can be recovered as simple inversion.
+* In *split-band inversion*, the band is first split in half, and each part is inverted separately. The exact split-point frequency is configurable. If you don't know the split-point, try to set it to around half the inversion carrier.
 
-## How can I tell if it's frequency inversion or not?
+## How can I tell if a sound is frequency inversion or not?
 
-(To be added later)
+Try running the sample through `deinvert`. If it doesn't become even remotely intelligible, it's probably not frequency inversion.
+
+Try adding a split-point with `-s`. Set it to half the inversion carrier frequency. If it doesn't become even remotely intelligible, it's probably not split-band frequency inversion.
+
+Here's what simple inversion sounds like: [simple_inversion.mp3](https://oona.windytan.com/blogfiles/simple_inversion.mp3)
+
+Here's what split-band inversion sounds like: [split_band_inversion.mp3](https://oona.windytan.com/blogfiles/split_band_inversion.mp3)
 
 ## How can I scramble some audio?
 
