@@ -32,7 +32,7 @@ Here's what simple inversion sounds like: [simple_inversion.mp3](https://oona.wi
 
 Here's what split-band inversion sounds like: [split_band_inversion.mp3](https://oona.windytan.com/blogfiles/split_band_inversion.mp3)
 
-Notice how you can quite easily spot some words by ear in those samples if you know what you're looking for (such as 'simple inversion' and 'split-band inversion'). If the audio is more badly distorted or sounds choppy, it's probably not frequency inversion.
+Notice how you can quite easily spot some words by ear in those samples if you know what you're looking for (such as 'simple inversion' and 'split-band inversion'). If the audio is more badly distorted or sounds choppy at all, it's probably not frequency inversion.
 
 ## How can I scramble some audio?
 
@@ -42,7 +42,7 @@ Do note that frequency inversion is not encryption. It's only good for toy purpo
 
 ## What's the sound file format?
 
-Deinvert supports [libsndfile formats](https://libsndfile.github.io/libsndfile/formats.html). Do note that the list of formats continues after the table. For instance, OGG and MP3 support has been added.
+Deinvert supports [libsndfile formats](https://libsndfile.github.io/libsndfile/formats.html): .wav, .aiff, .au, .mp3, .ogg, .flac, and various less common formats. 
 
 If no input and output file is given, deinvert reads raw 16-bit PCM at 44100 Hz via stdin (pipe) and outputs in the same format via stdout.
 
