@@ -32,7 +32,7 @@ Here's what simple inversion sounds like: [simple_inversion.mp3](https://oona.wi
 
 Here's what split-band inversion sounds like: [split_band_inversion.mp3](https://oona.windytan.com/blogfiles/split_band_inversion.mp3)
 
-Notice how you can quite easily spot some words by ear in those samples if you know what you're looking for (such as 'simple inversion' and 'split-band inversion').
+Notice how you can quite easily spot some words by ear in those samples if you know what you're looking for (such as 'simple inversion' and 'split-band inversion'). If the audio is more badly distorted or sounds choppy, it's probably not frequency inversion.
 
 ## How can I scramble some audio?
 
