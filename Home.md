@@ -8,7 +8,7 @@ Deinvert is a command-line program for descrambling sound that has been obfuscat
 
 Deinvert does _not_ support any modern scrambler like variable split-band (VSB), time-slicing, digital scrambling, any kind of encryption, or anything else that has a time-domain element. It only does frequency inversion.
 
-It's very unlikely that a random modern sample of scrambled audio could be descrambled with deinvert. Frequency inversion is not a common form of scrambling audio these days, because it's highly insecure.  If you run a piece of scrambled audio through deinvert (with default settings) and it does not become even remotely intelligible it's unfortunately probably not frequency inversion.
+It's very unlikely that anything today would be frequency inversion scrambled. Frequency inversion is not a common form of scrambling audio these days, because it's highly insecure.  If you run a piece of scrambled audio through deinvert (with default settings) and it does not become even remotely intelligible it's unfortunately probably not frequency inversion.
 
 ## What is frequency inversion?
 
