@@ -44,7 +44,7 @@ Do note that frequency inversion is not encryption. It's only good for toy purpo
 
 Deinvert supports [libsndfile formats](https://libsndfile.github.io/libsndfile/formats.html): .wav, .aiff, .au, .mp3, .ogg, .flac, and various less common formats. 
 
-If no input and output file is given, deinvert reads raw 16-bit PCM at 44100 Hz via stdin (pipe) and outputs in the same format via stdout.
+If no input and output file is given, deinvert reads raw 16-bit PCM at 44100 Hz via stdin (pipe) and outputs in the same format via stdout. This is so that it could be used via a pipe with a radio receiver program like Gqrx.
 
 ## I tried deinvert but still can't understand the sound?
 
