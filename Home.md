@@ -24,6 +24,8 @@ It's very unlikely that anything today would be frequency inversion scrambled. F
 
 ## How can I tell if a sound is frequency inversion or not?
 
+How long ago was the sound recorded? If it's less than 30 years old, it's probably not frequency inversion.
+
 Try running the sample through `deinvert`. If it doesn't become even remotely intelligible, it's probably not frequency inversion.
 
 Try adding a split-point with `-s`. Set it to half the inversion carrier frequency. If it doesn't become even remotely intelligible, it's probably not split-band frequency inversion.
