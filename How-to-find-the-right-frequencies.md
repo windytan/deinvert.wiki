@@ -14,7 +14,7 @@ Open the sound file in Audacity. By default, you will see the waveform (oscillog
 
 ![Select 'Spectrogram'](https://i.imgur.com/f21y2Qr.png)
 
-You will now see a frequency representation of the sound. Look for a frequency that is overall darker than all the other frequencies. This 'dip' will quite likely correspond to the split-point frequency.
+You will now see a frequency representation of the sound. Look for a frequency that is overall darker than all the other frequencies. This horizontal dark band, or 'dip', will quite likely correspond to the split-point frequency.
 
 For example, in this file, the split-point frequency seems to be around 1.3 kHz, which corresponds to the option `-s 1300`.
 
