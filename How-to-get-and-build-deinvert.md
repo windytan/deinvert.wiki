@@ -2,7 +2,7 @@ You will need Linux or macOS (or Windows 10, see below) and some basic knowledge
 
 First, install everything that is needed for compiling deinvert. Type this command into the terminal:
 
-    sudo apt install libsndfile1-dev libliquid-dev automake autoconf git build-essential && sudo ldconfig
+    sudo apt install libsndfile1-dev libliquid-dev meson git build-essential && sudo ldconfig
 
 Now you need to download the source code from this repository. Type this on the command line:
 
@@ -10,9 +10,9 @@ Now you need to download the source code from this repository. Type this on the 
 
 Next, compile the binary:
 
-    ./autogen.sh && ./configure && make
+    meson setup build && cd build && meson compile
 
-The program will be in the `src` subdirectory.
+The program will be in the `build` subdirectory.
 
 ## What about Windows?
 
